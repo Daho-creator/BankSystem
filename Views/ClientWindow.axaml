@@ -1,0 +1,97 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:BankSystem.ViewModels"
+        x:Class="BankSystem.Views.ClientWindow"
+        x:DataType="vm:ClientViewModel"
+        Title="Клиент — банковская система"
+        Width="1100"
+        Height="720"
+        MinWidth="900"
+        MinHeight="600">
+    <Grid Margin="16" RowDefinitions="Auto,*,Auto">
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto">
+            <StackPanel>
+                <TextBlock Text="Личный кабинет клиента" FontSize="22" FontWeight="SemiBold" />
+                <TextBlock Text="{Binding WelcomeText}" Opacity="0.7" />
+            </StackPanel>
+            <Button Grid.Column="1" Content="Выйти" Command="{Binding SignOutCommand}" VerticalAlignment="Center" />
+        </Grid>
+
+        <Panel Grid.Row="1" Margin="0,12,0,0">
+            <Grid IsVisible="{Binding IsAccountsListVisible}" ColumnDefinitions="320,*">
+                <StackPanel Spacing="8">
+                    <TextBlock Text="Шаг 1: открыть счёт" FontWeight="SemiBold" />
+                    <ComboBox ItemsSource="{Binding AccountTypeOptions}" SelectedItem="{Binding AccountType}" />
+                    <ComboBox ItemsSource="{Binding CurrencyOptions}" SelectedItem="{Binding AccountCurrency}" />
+                    <TextBlock Text="{Binding BankRateHint}" TextWrapping="Wrap" Opacity="0.8" />
+                    <TextBox Watermark="Сумма кредита"
+                             Text="{Binding CreditRequestedAmount}"
+                             IsVisible="{Binding IsCreditType}" />
+                    <Button Content="Открыть счёт" Command="{Binding OpenAccountCommand}" />
+                    <Separator Margin="0,8" />
+                    <TextBlock Text="Шаг 2: войти в счёт" FontWeight="SemiBold" />
+                    <Button Content="Войти в выбранный счёт" Command="{Binding EnterAccountCommand}" />
+                    <Button Content="Обновить список" Command="{Binding RefreshAccountsCommand}" />
+                </StackPanel>
+                <Border Grid.Column="1" Margin="12,0,0,0" BorderBrush="#CBD5E1" BorderThickness="1" CornerRadius="6">
+                    <ListBox ItemsSource="{Binding Accounts}"
+                             SelectedItem="{Binding SelectedAccount}"
+                             MinHeight="360">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate x:DataType="vm:AccountRow">
+                                <TextBlock Text="{Binding DisplayLine}" TextWrapping="Wrap" Padding="4,6" />
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Border>
+            </Grid>
+
+            <Grid IsVisible="{Binding IsAccountWorkspace}" ColumnDefinitions="320,*">
+                <StackPanel Spacing="8">
+                    <Button Content="← Назад к списку счетов" Command="{Binding LeaveAccountCommand}" />
+                    <TextBlock Text="{Binding ActiveAccountTitle}" FontWeight="SemiBold" TextWrapping="Wrap" />
+                    <StackPanel IsVisible="{Binding ShowActiveAccountRate}" Spacing="4">
+                        <TextBlock Text="Процентная ставка:" Opacity="0.7" />
+                        <TextBlock Text="{Binding ActiveAccountInterestDisplay}" FontSize="18" FontWeight="Bold" />
+                        <TextBlock Text="{Binding ActiveAccountRateInfo}" TextWrapping="Wrap" Opacity="0.8" />
+                    </StackPanel>
+                    <Separator Margin="0,8" />
+                    <TextBlock Text="Операции" FontWeight="SemiBold" />
+                    <TextBox Watermark="Сумма" Text="{Binding OperationAmount}" />
+                    <Button Content="Пополнить" Command="{Binding DepositCommand}" />
+                    <Button Content="Снять"
+                            Command="{Binding WithdrawCommand}"
+                            IsVisible="{Binding CanWithdrawFromActiveAccount}" />
+                    <Separator Margin="0,8" />
+                    <TextBlock Text="Перевод по номеру телефона" FontWeight="SemiBold" />
+                    <TextBox Watermark="Телефон получателя" Text="{Binding TransferRecipientPhone}" />
+                    <Button Content="Найти счета получателя" Command="{Binding FindRecipientAccountsCommand}" />
+                    <ComboBox ItemsSource="{Binding TransferTargetAccounts}"
+                              SelectedItem="{Binding SelectedTransferTarget}">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate x:DataType="vm:AccountRow">
+                                <TextBlock Text="{Binding Id}" />
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                    <TextBox Watermark="Сумма перевода" Text="{Binding TransferAmount}" />
+                    <Button Content="Перевести" Command="{Binding TransferCommand}" />
+                    <Button Content="Обновить транзакции" Command="{Binding RefreshTransactionsCommand}" />
+                </StackPanel>
+                <Border Grid.Column="1" Margin="12,0,0,0" BorderBrush="#CBD5E1" BorderThickness="1" CornerRadius="6">
+                    <ListBox ItemsSource="{Binding Transactions}" MinHeight="360">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate x:DataType="vm:TransactionRow">
+                                <TextBlock Text="{Binding DisplayLine}" TextWrapping="Wrap" Padding="4,6" />
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Border>
+            </Grid>
+        </Panel>
+
+        <Border Grid.Row="2" Margin="0,12,0,0" Padding="10" Background="#E2E8F0" CornerRadius="6">
+            <TextBlock Text="{Binding StatusMessage}" TextWrapping="Wrap" Foreground="#0F172A" />
+        </Border>
+    </Grid>
+</Window>

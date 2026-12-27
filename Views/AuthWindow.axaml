@@ -1,0 +1,92 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:BankSystem.ViewModels"
+        xmlns:cfg="using:BankSystem.Configuration"
+        x:Class="BankSystem.Views.AuthWindow"
+        x:DataType="vm:AuthViewModel"
+        Title="Банковская система — регистрация"
+        Width="480"
+        Height="620"
+        MinWidth="420"
+        MinHeight="560"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False">
+    <ScrollViewer>
+        <StackPanel Margin="28" Spacing="12">
+            <TextBlock Text="Банковская система"
+                       FontSize="26"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center" />
+            <TextBlock Text="{Binding ModeTitle}"
+                       FontSize="18"
+                       FontWeight="SemiBold"
+                       HorizontalAlignment="Center" />
+
+            <TextBlock Text="Тип пользователя" FontWeight="SemiBold" Margin="0,8,0,0" />
+            <StackPanel Spacing="6">
+                <RadioButton x:Name="ClientRoleButton"
+                             Content="Клиент"
+                             GroupName="UserRole"
+                             IsChecked="True" />
+                <RadioButton x:Name="ManagerRoleButton"
+                             Content="Менеджер"
+                             GroupName="UserRole" />
+                <RadioButton x:Name="AdministratorRoleButton"
+                             Content="Администратор"
+                             GroupName="UserRole" />
+            </StackPanel>
+
+            <StackPanel Spacing="8">
+                <TextBox x:Name="FullNameBox"
+                         Watermark="ФИО (например Иван Петров)"
+                         MaxLength="{x:Static cfg:RegistrationFieldLimits.FullName}" />
+                <TextBox x:Name="PhoneBox"
+                         Watermark="Телефон (89001234567)"
+                         MaxLength="{x:Static cfg:RegistrationFieldLimits.Phone}" />
+                <TextBox x:Name="EmailBox"
+                         Watermark="Email (user@bank.ru)"
+                         MaxLength="{x:Static cfg:RegistrationFieldLimits.Email}" />
+            </StackPanel>
+
+            <StackPanel x:Name="ClientFieldsPanel" Spacing="8">
+                <TextBox x:Name="PassportBox"
+                         Watermark="Паспорт (1234567890)"
+                         MaxLength="{x:Static cfg:RegistrationFieldLimits.Passport}" />
+            </StackPanel>
+
+            <StackPanel x:Name="StaffFieldsPanel" Spacing="8" IsVisible="False">
+                <TextBox x:Name="StaffNumberBox"
+                         Watermark="Табельный номер (M-1 или A-1)"
+                         MaxLength="{x:Static cfg:RegistrationFieldLimits.StaffNumber}" />
+            </StackPanel>
+
+            <TextBox x:Name="LoginIdBox"
+                     Watermark="ID для входа"
+                     MaxLength="{x:Static cfg:RegistrationFieldLimits.LoginId}"
+                     IsVisible="False" />
+
+            <Button Content="{Binding SubmitButtonText}"
+                    Click="OnSubmitClick"
+                    HorizontalAlignment="Stretch"
+                    Height="40"
+                    Margin="0,8,0,0" />
+
+            <Button Content="{Binding ToggleModeText}"
+                    Command="{Binding ToggleModeCommand}"
+                    HorizontalAlignment="Stretch"
+                    Classes="accent"
+                    Background="Transparent" />
+
+            <Border Padding="12"
+                    Background="#E2E8F0"
+                    CornerRadius="8"
+                    Margin="0,8,0,0">
+                <TextBlock Text="{Binding StatusMessage}" TextWrapping="Wrap" Foreground="#0F172A" />
+            </Border>
+
+            <TextBlock Opacity="0.65"
+                       TextWrapping="Wrap"
+                       Text="После регистрации сохраните ID и войдите отдельно. Сотрудники регистрируются только по табельному номеру, выданному администратором." />
+        </StackPanel>
+    </ScrollViewer>
+</Window>

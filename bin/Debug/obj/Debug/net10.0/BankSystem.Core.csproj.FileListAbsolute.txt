@@ -1,0 +1,12 @@
+/Users/daho/BankSystem/BankSystem.Core/bin/Debug/net10.0/BankSystem.Core.deps.json
+/Users/daho/BankSystem/BankSystem.Core/bin/Debug/net10.0/BankSystem.Core.dll
+/Users/daho/BankSystem/BankSystem.Core/bin/Debug/net10.0/BankSystem.Core.pdb
+/Users/daho/BankSystem/BankSystem.Core/obj/Debug/net10.0/BankSystem.Core.csproj.AssemblyReference.cache
+/Users/daho/BankSystem/BankSystem.Core/obj/Debug/net10.0/BankSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/daho/BankSystem/BankSystem.Core/obj/Debug/net10.0/BankSystem.Core.AssemblyInfoInputs.cache
+/Users/daho/BankSystem/BankSystem.Core/obj/Debug/net10.0/BankSystem.Core.AssemblyInfo.cs
+/Users/daho/BankSystem/BankSystem.Core/obj/Debug/net10.0/BankSystem.Core.csproj.CoreCompileInputs.cache
+/Users/daho/BankSystem/BankSystem.Core/obj/Debug/net10.0/BankSystem.Core.dll
+/Users/daho/BankSystem/BankSystem.Core/obj/Debug/net10.0/refint/BankSystem.Core.dll
+/Users/daho/BankSystem/BankSystem.Core/obj/Debug/net10.0/BankSystem.Core.pdb
+/Users/daho/BankSystem/BankSystem.Core/obj/Debug/net10.0/ref/BankSystem.Core.dll

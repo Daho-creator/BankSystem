@@ -1,0 +1,87 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:BankSystem.ViewModels"
+        x:Class="BankSystem.Views.AdministratorWindow"
+        x:DataType="vm:AdministratorViewModel"
+        Title="Администратор — управление"
+        Width="1100"
+        Height="720"
+        MinWidth="900"
+        MinHeight="600">
+    <Grid Margin="16" RowDefinitions="Auto,Auto,*,Auto">
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto">
+            <StackPanel>
+                <TextBlock Text="Панель администратора" FontSize="22" FontWeight="SemiBold" />
+                <TextBlock Text="{Binding WelcomeText}" Opacity="0.7" />
+            </StackPanel>
+            <Button Grid.Column="1" Content="Выйти" Command="{Binding SignOutCommand}" VerticalAlignment="Center" />
+        </Grid>
+
+        <Border Grid.Row="1" Margin="0,12,0,0" Padding="10" Background="#E2E8F0" CornerRadius="6">
+            <Grid ColumnDefinitions="*,Auto">
+                <TextBlock Text="{Binding KeyRateInfo}"
+                           TextWrapping="Wrap"
+                           VerticalAlignment="Center"
+                           Foreground="#0F172A" />
+                <Button Grid.Column="1" 
+                        Content="Обновить ставки ЦБ" 
+                        Command="{Binding RefreshKeyRateCommand}"
+                        Foreground="#000000" />
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="2" Margin="0,12,0,0" ColumnDefinitions="320,*,280">
+            <StackPanel Spacing="8">
+                <TextBlock Text="Клиенты банка" FontWeight="SemiBold" />
+                <ComboBox ItemsSource="{Binding Clients}" SelectedItem="{Binding SelectedClient}">
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate x:DataType="vm:ClientRow">
+                            <TextBlock Text="{Binding FullName}" />
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                </ComboBox>
+                <Button Content="Обновить клиентов" Command="{Binding LoadClientsCommand}" />
+                <Button Content="Показать счета клиента" Command="{Binding LoadClientAccountsCommand}" />
+                <Separator Margin="0,8" />
+                <TextBlock Text="Заморозка / разморозка" FontWeight="SemiBold" />
+                <TextBox Watermark="Причина заморозки" Text="{Binding FreezeReason}" MaxLength="500" />
+                <Button Content="Заморозить" Command="{Binding FreezeAccountCommand}" />
+                <Button Content="Разморозить" Command="{Binding UnfreezeAccountCommand}" />
+            </StackPanel>
+
+            <Border Grid.Column="1" Margin="12,0,0,0" BorderBrush="#CBD5E1" BorderThickness="1" CornerRadius="6">
+                <ListBox ItemsSource="{Binding ClientAccounts}"
+                         SelectedItem="{Binding SelectedAccount}"
+                         MinHeight="360">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate x:DataType="vm:AccountRow">
+                            <TextBlock Text="{Binding DisplayLine}" TextWrapping="Wrap" Padding="4,6" />
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Border>
+
+            <StackPanel Grid.Column="2" Margin="12,0,0,0" Spacing="8">
+                <TextBlock Text="Табельные номера" FontWeight="SemiBold" />
+                <TextBlock Text="Выпуск номеров для регистрации сотрудников (M-1, A-1…)" Opacity="0.7" TextWrapping="Wrap" />
+                <ComboBox ItemsSource="{Binding IssueStaffRoleOptions}" SelectedItem="{Binding IssueStaffRole}" />
+                <TextBox Watermark="Количество (1–20)" Text="{Binding IssueCount}" MaxLength="2" />
+                <Button Content="Выпустить номера" Command="{Binding IssueStaffNumbersCommand}" />
+                <Button Content="Обновить пул" Command="{Binding LoadStaffNumberPoolCommand}" />
+                <Border BorderBrush="#CBD5E1" BorderThickness="1" CornerRadius="6" MinHeight="280">
+                    <ListBox ItemsSource="{Binding StaffNumberPool}">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate x:DataType="vm:StaffNumberRow">
+                                <TextBlock Text="{Binding DisplayLine}" TextWrapping="Wrap" Padding="4,4" FontSize="12" />
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Border>
+            </StackPanel>
+        </Grid>
+
+        <Border Grid.Row="3" Margin="0,12,0,0" Padding="10" Background="#E2E8F0" CornerRadius="6">
+            <TextBlock Text="{Binding StatusMessage}" TextWrapping="Wrap" Foreground="#0F172A" />
+        </Border>
+    </Grid>
+</Window>

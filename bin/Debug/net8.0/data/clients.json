@@ -1,0 +1,327 @@
+[
+  {
+    "id": "CLIENT-83C7C8961175",
+    "fullName": "\u041A\u0443\u0437\u043D\u0435\u0446\u043E\u0432 \u0412\u043B\u0430\u0434\u0438\u0441\u043B\u0430\u0432 \u0415\u0432\u0433\u0435\u043D\u044C\u0435\u0432\u0438\u0447",
+    "phone": "\u002B7983348160",
+    "email": "ichel565@gmail.com",
+    "passportData": "6920 933494",
+    "createdAt": "2026-06-25T21:22:43.117807Z",
+    "accounts": [
+      {
+        "accountType": "credit",
+        "creditLimit": 10000,
+        "debt": 0,
+        "interestRate": 0.1725,
+        "paymentDueDate": "2026-07-25T21:27:42.254185Z",
+        "requestedAmount": 10000,
+        "isApproved": true,
+        "isRejected": false,
+        "approvedById": "MANAGER-55149FF2F011",
+        "id": "CREDITACCOUNT-7C08EB68321F",
+        "ownerId": "CLIENT-83C7C8961175",
+        "currency": "RUB",
+        "balance": 10000,
+        "isActive": true,
+        "isFrozen": false,
+        "freezeReason": "",
+        "openedDate": "2026-06-25T21:27:42.254106Z",
+        "createdAt": "2026-06-25T21:27:42.253969Z",
+        "transactions": [
+          {
+            "id": "TRANSACTION-DFF4656EC64B",
+            "amount": 900,
+            "type": "transfer",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-25T21:32:07.81816Z",
+            "createdAt": "2026-06-25T21:32:07.818158Z",
+            "toAccountId": "CREDITACCOUNT-7C08EB68321F"
+          }
+        ]
+      },
+      {
+        "accountType": "debit",
+        "id": "DEBITACCOUNT-A34B5AAE07B0",
+        "ownerId": "CLIENT-83C7C8961175",
+        "currency": "USD",
+        "balance": 2000,
+        "isActive": true,
+        "isFrozen": false,
+        "freezeReason": "",
+        "openedDate": "2026-06-25T21:32:56.664419Z",
+        "createdAt": "2026-06-25T21:32:56.664418Z",
+        "transactions": [
+          {
+            "id": "TRANSACTION-AC48F6453B9D",
+            "amount": 1000,
+            "type": "transfer",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-26T00:39:08.326287Z",
+            "createdAt": "2026-06-26T00:39:08.326286Z",
+            "toAccountId": "DEBITACCOUNT-A34B5AAE07B0"
+          },
+          {
+            "id": "TRANSACTION-DCFCDD24E8E6",
+            "amount": 1000,
+            "type": "transfer",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-26T00:39:26.5129Z",
+            "createdAt": "2026-06-26T00:39:26.512899Z",
+            "toAccountId": "DEBITACCOUNT-A34B5AAE07B0"
+          }
+        ]
+      },
+      {
+        "accountType": "credit",
+        "creditLimit": 10000,
+        "debt": 0,
+        "interestRate": 0.18,
+        "paymentDueDate": "2026-07-25T21:33:01.37692Z",
+        "requestedAmount": 10000,
+        "isApproved": true,
+        "isRejected": false,
+        "approvedById": "MANAGER-55149FF2F011",
+        "id": "CREDITACCOUNT-4A3136A3669C",
+        "ownerId": "CLIENT-83C7C8961175",
+        "currency": "USD",
+        "balance": 10000,
+        "isActive": true,
+        "isFrozen": false,
+        "freezeReason": "",
+        "openedDate": "2026-06-25T21:33:01.37692Z",
+        "createdAt": "2026-06-25T21:33:01.376919Z",
+        "transactions": []
+      },
+      {
+        "accountType": "credit",
+        "creditLimit": 10000,
+        "debt": 0,
+        "interestRate": 0.1725,
+        "paymentDueDate": "2026-07-29T10:33:31.352576Z",
+        "requestedAmount": 10000,
+        "isApproved": true,
+        "isRejected": false,
+        "approvedById": "MANAGER-55149FF2F011",
+        "id": "CREDITACCOUNT-0E47D820DD36",
+        "ownerId": "CLIENT-83C7C8961175",
+        "currency": "RUB",
+        "balance": 10000,
+        "isActive": true,
+        "isFrozen": false,
+        "freezeReason": "",
+        "openedDate": "2026-06-29T10:33:31.352576Z",
+        "createdAt": "2026-06-29T10:33:31.352573Z",
+        "transactions": []
+      }
+    ]
+  },
+  {
+    "id": "CLIENT-A85552AB03D0",
+    "fullName": "\u041C\u0438\u0440\u043E\u043D\u043E\u0432 \u041F\u0430\u0432\u0435\u043B \u0410\u043B\u0435\u043A\u0441\u0435\u0435\u0432\u0438\u0447",
+    "phone": "\u002B7933333333",
+    "email": "mpa@gmail.com",
+    "passportData": "1111 111111",
+    "createdAt": "2026-06-25T21:30:02.618313Z",
+    "accounts": [
+      {
+        "accountType": "debit",
+        "id": "DEBITACCOUNT-E90714DA20BF",
+        "ownerId": "CLIENT-A85552AB03D0",
+        "currency": "RUB",
+        "balance": 21000,
+        "isActive": true,
+        "isFrozen": false,
+        "freezeReason": "",
+        "openedDate": "2026-06-25T21:30:54.562769Z",
+        "createdAt": "2026-06-25T21:30:54.562764Z",
+        "transactions": [
+          {
+            "id": "TRANSACTION-B24ECDC50D5F",
+            "amount": 1000,
+            "type": "deposit",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-25T21:31:00.581627Z",
+            "createdAt": "2026-06-25T21:31:00.581531Z",
+            "toAccountId": "DEBITACCOUNT-E90714DA20BF"
+          },
+          {
+            "id": "TRANSACTION-4FE3C67D2DF7",
+            "amount": 100,
+            "type": "withdraw",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-25T21:31:21.712575Z",
+            "createdAt": "2026-06-25T21:31:21.712572Z",
+            "fromAccountId": "DEBITACCOUNT-E90714DA20BF"
+          },
+          {
+            "id": "TRANSACTION-DFF4656EC64B",
+            "amount": 900,
+            "type": "transfer",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-25T21:32:07.81816Z",
+            "createdAt": "2026-06-25T21:32:07.818158Z",
+            "fromAccountId": "DEBITACCOUNT-E90714DA20BF"
+          },
+          {
+            "id": "TRANSACTION-058020C3A350",
+            "amount": 1000,
+            "type": "deposit",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-29T09:31:54.661995Z",
+            "createdAt": "2026-06-29T09:31:54.661992Z",
+            "toAccountId": "DEBITACCOUNT-E90714DA20BF"
+          },
+          {
+            "id": "TRANSACTION-CC1B7654B53B",
+            "amount": 10000,
+            "type": "deposit",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-30T12:53:49.441713Z",
+            "createdAt": "2026-06-30T12:53:49.441712Z",
+            "toAccountId": "DEBITACCOUNT-E90714DA20BF"
+          },
+          {
+            "id": "TRANSACTION-E2EBAB85F9FE",
+            "amount": 10000,
+            "type": "deposit",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-30T12:53:57.491169Z",
+            "createdAt": "2026-06-30T12:53:57.491168Z",
+            "toAccountId": "DEBITACCOUNT-E90714DA20BF"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CLIENT-E4A2D03B5E6A",
+    "fullName": "\u041A\u0443\u0437\u043D\u0435\u0446\u043E\u0432 \u0415\u0432\u0433\u0435\u043D\u0438\u0439 \u042E\u0440\u044C\u0435\u0432\u0438\u0447",
+    "phone": "\u002B79999999999",
+    "email": "keu@gmail.com",
+    "passportData": "2222 222222",
+    "createdAt": "2026-06-26T00:25:38.659659Z",
+    "accounts": [
+      {
+        "accountType": "debit",
+        "id": "DEBITACCOUNT-E39D7BB45E57",
+        "ownerId": "CLIENT-E4A2D03B5E6A",
+        "currency": "USD",
+        "balance": 8000,
+        "isActive": true,
+        "isFrozen": false,
+        "freezeReason": "",
+        "openedDate": "2026-06-26T00:28:54.017938Z",
+        "createdAt": "2026-06-26T00:28:54.017935Z",
+        "transactions": [
+          {
+            "id": "TRANSACTION-E8D169683C38",
+            "amount": 10000,
+            "type": "deposit",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-26T00:29:44.461578Z",
+            "createdAt": "2026-06-26T00:29:44.461576Z",
+            "toAccountId": "DEBITACCOUNT-E39D7BB45E57"
+          },
+          {
+            "id": "TRANSACTION-AC48F6453B9D",
+            "amount": 1000,
+            "type": "transfer",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-26T00:39:08.326287Z",
+            "createdAt": "2026-06-26T00:39:08.326286Z",
+            "fromAccountId": "DEBITACCOUNT-E39D7BB45E57"
+          },
+          {
+            "id": "TRANSACTION-DCFCDD24E8E6",
+            "amount": 1000,
+            "type": "transfer",
+            "status": "Completed",
+            "description": "",
+            "timestamp": "2026-06-26T00:39:26.5129Z",
+            "createdAt": "2026-06-26T00:39:26.512899Z",
+            "fromAccountId": "DEBITACCOUNT-E39D7BB45E57"
+          }
+        ]
+      },
+      {
+        "accountType": "deposit",
+        "rate": 0.05,
+        "expiry": "2027-06-26T00:31:33.092006Z",
+        "id": "DEPOSITACCOUNT-21F3B668AA13",
+        "ownerId": "CLIENT-E4A2D03B5E6A",
+        "currency": "USD",
+        "balance": 0,
+        "isActive": true,
+        "isFrozen": false,
+        "freezeReason": "",
+        "openedDate": "2026-06-26T00:31:33.103911Z",
+        "createdAt": "2026-06-26T00:31:33.103907Z",
+        "transactions": []
+      },
+      {
+        "accountType": "deposit",
+        "rate": 0.1225,
+        "expiry": "2027-06-26T00:31:56.715958Z",
+        "id": "DEPOSITACCOUNT-157A22ED2258",
+        "ownerId": "CLIENT-E4A2D03B5E6A",
+        "currency": "RUB",
+        "balance": 0,
+        "isActive": true,
+        "isFrozen": false,
+        "freezeReason": "",
+        "openedDate": "2026-06-26T00:31:56.71745Z",
+        "createdAt": "2026-06-26T00:31:56.71745Z",
+        "transactions": []
+      },
+      {
+        "accountType": "credit",
+        "creditLimit": 10000,
+        "debt": 0,
+        "interestRate": 0.1725,
+        "paymentDueDate": "2026-07-26T00:33:06.9795Z",
+        "requestedAmount": 10000,
+        "isApproved": true,
+        "isRejected": false,
+        "approvedById": "MANAGER-55149FF2F011",
+        "id": "CREDITACCOUNT-21E4C8B466B5",
+        "ownerId": "CLIENT-E4A2D03B5E6A",
+        "currency": "RUB",
+        "balance": 10000,
+        "isActive": true,
+        "isFrozen": false,
+        "freezeReason": "",
+        "openedDate": "2026-06-26T00:33:06.9795Z",
+        "createdAt": "2026-06-26T00:33:06.979497Z",
+        "transactions": []
+      }
+    ]
+  },
+  {
+    "id": "CLIENT-C70ED387A598",
+    "fullName": "\u041A\u0443\u0437\u043D\u0435\u0446\u043E\u0432 \u0412\u043B\u0430\u0434\u0438\u0441\u043B\u0430\u0432 \u0415\u0432\u0433\u0435\u043D\u044C\u0435\u0432\u0438\u0447",
+    "phone": "\u002B79833481600",
+    "email": "fff@gmail.com",
+    "passportData": "6920 933495",
+    "createdAt": "2026-06-29T07:51:49.323199Z",
+    "accounts": []
+  },
+  {
+    "id": "CLIENT-6A3D8B1B7A1A",
+    "fullName": "\u0425\u0443\u0434\u044F\u0448\u043E\u0432\u0430 \u041C\u0430\u0440\u0438\u044F \u0418\u0432\u0430\u043D\u043E\u0432\u043D\u0430",
+    "phone": "\u002B79138109852",
+    "email": "mixmary7@gmail.com",
+    "passportData": "5647 765342",
+    "createdAt": "2026-07-01T16:16:47.15707Z",
+    "accounts": []
+  }
+]

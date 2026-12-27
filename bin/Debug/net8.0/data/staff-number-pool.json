@@ -1,0 +1,173 @@
+{
+  "entries": [
+    {
+      "number": "A-1",
+      "role": "administrator",
+      "isUsed": true,
+      "issuedAt": "2026-01-01T00:00:00Z",
+      "usedByStaffId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-1",
+      "role": "manager",
+      "isUsed": true,
+      "issuedAt": "2026-06-25T21:25:24.867344Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11",
+      "usedByStaffId": "MANAGER-55149FF2F011"
+    },
+    {
+      "number": "M-2",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:10:59.575791Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-3",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:02.315117Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-4",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351408Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-5",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351408Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-6",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351409Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-7",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351409Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-8",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351409Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-9",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351409Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-10",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-11",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-12",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-13",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-14",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-15",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-16",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-17",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-18",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-19",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.35141Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-20",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351413Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-21",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351413Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-22",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351413Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    },
+    {
+      "number": "M-23",
+      "role": "manager",
+      "isUsed": false,
+      "issuedAt": "2026-06-26T00:11:13.351413Z",
+      "issuedByAdministratorId": "ADMINISTRATOR-2A8BB9E36A11"
+    }
+  ]
+}
